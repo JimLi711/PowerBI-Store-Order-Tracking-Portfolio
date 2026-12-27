@@ -14,6 +14,3 @@
 - 业务问题：追踪门店对产品A/B的订货履约情况，识别近7天未订货门店，定位到二级负责人 → 管店人 → 门店，输出催订清单。
 - 数据模型：`架构[脱敏门店编码] (1) → 数据库（脱敏）[脱敏门店编码] (*)`，单向筛选。
 - 核心 DAX：活跃门店数、配送率、配送差异、7天未订货门店数。
-- 项目目录：[01-store-reorder-tracking](01-store-reorder-tracking/)
-
-![看板截图](01-store-reorder-tracking/images/overview.png)
